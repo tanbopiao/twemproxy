@@ -311,3 +311,10 @@ Thank you to all of our [contributors](https://github.com/twitter/twemproxy/grap
 Copyright 2012 Twitter, Inc.
 
 Licensed under the Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
+
+---
+
+## 保存价值与利用方案（元枢体系收编备注）
+
+- **保存价值**：12334★ 的高星仓库，Redis/memcached 代理，Twitter 出品已停更；分片代理架构参照。上游已实质停更，属高价值无人接盘仓库；许可 Apache-2.0，档位「纯引用」。
+- **利用方案**：按「纯引用」档位归档；元枢体系按需参照其设计与实现，后续可结合业务线做深读或适配。
